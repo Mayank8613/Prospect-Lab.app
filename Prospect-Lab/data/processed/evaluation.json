@@ -1,0 +1,200 @@
+{
+  "folds": [
+    {
+      "year": 2014,
+      "train_n": 282,
+      "test_n": 36,
+      "pts_mae": 2.919539135069995
+    },
+    {
+      "year": 2015,
+      "train_n": 318,
+      "test_n": 22,
+      "pts_mae": 2.6098288598525063
+    },
+    {
+      "year": 2016,
+      "train_n": 340,
+      "test_n": 37,
+      "pts_mae": 2.742521662403677
+    },
+    {
+      "year": 2017,
+      "train_n": 377,
+      "test_n": 30,
+      "pts_mae": 2.8120321822879704
+    },
+    {
+      "year": 2018,
+      "train_n": 407,
+      "test_n": 43,
+      "pts_mae": 3.358445297804409
+    },
+    {
+      "year": 2019,
+      "train_n": 450,
+      "test_n": 35,
+      "pts_mae": 2.432156778805974
+    },
+    {
+      "year": 2020,
+      "train_n": 485,
+      "test_n": 40,
+      "pts_mae": 2.5602389364638936
+    },
+    {
+      "year": 2021,
+      "train_n": 525,
+      "test_n": 26,
+      "pts_mae": 3.599463492858016
+    },
+    {
+      "year": 2022,
+      "train_n": 551,
+      "test_n": 41,
+      "pts_mae": 2.675215794354084
+    },
+    {
+      "year": 2023,
+      "train_n": 592,
+      "test_n": 36,
+      "pts_mae": 2.55792580024148
+    },
+    {
+      "year": 2024,
+      "train_n": 628,
+      "test_n": 30,
+      "pts_mae": 2.9155968484744537
+    },
+    {
+      "year": 2025,
+      "train_n": 658,
+      "test_n": 104,
+      "pts_mae": 3.19725558889957
+    },
+    {
+      "year": 2026,
+      "train_n": 762,
+      "test_n": 67,
+      "pts_mae": 3.5519555587770024
+    },
+    {
+      "year": 2027,
+      "train_n": 829,
+      "test_n": 32,
+      "pts_mae": 3.863225614232565
+    }
+  ],
+  "metrics": [
+    {
+      "target": "Min_PerGame_NBA",
+      "label": "Minutes",
+      "n": 579,
+      "mae": 5.808,
+      "rmse": 7.242,
+      "r2": 0.046,
+      "baseline_mae": 6.722,
+      "lift_vs_baseline": 0.914
+    },
+    {
+      "target": "PTS_PerGame_NBA",
+      "label": "Points",
+      "n": 579,
+      "mae": 3.035,
+      "rmse": 3.851,
+      "r2": 0.14,
+      "baseline_mae": 3.276,
+      "lift_vs_baseline": 0.241
+    },
+    {
+      "target": "TRB_PerGame_NBA",
+      "label": "Rebounds",
+      "n": 579,
+      "mae": 1.151,
+      "rmse": 1.496,
+      "r2": 0.369,
+      "baseline_mae": 1.255,
+      "lift_vs_baseline": 0.105
+    },
+    {
+      "target": "AST_PerGame_NBA",
+      "label": "Assists",
+      "n": 579,
+      "mae": 0.732,
+      "rmse": 0.999,
+      "r2": 0.414,
+      "baseline_mae": 0.779,
+      "lift_vs_baseline": 0.047
+    },
+    {
+      "target": "STL_PerGame_NBA",
+      "label": "Steals",
+      "n": 579,
+      "mae": 0.221,
+      "rmse": 0.318,
+      "r2": 0.285,
+      "baseline_mae": 0.251,
+      "lift_vs_baseline": 0.03
+    },
+    {
+      "target": "BLK_PerGame_NBA",
+      "label": "Blocks",
+      "n": 579,
+      "mae": 0.47,
+      "rmse": 0.595,
+      "r2": 0.211,
+      "baseline_mae": 0.483,
+      "lift_vs_baseline": 0.014
+    },
+    {
+      "target": "TO_PerGame_NBA",
+      "label": "Turnovers",
+      "n": 579,
+      "mae": 0.287,
+      "rmse": 0.408,
+      "r2": 0.184,
+      "baseline_mae": 0.308,
+      "lift_vs_baseline": 0.022
+    },
+    {
+      "target": "FG%_NBA",
+      "label": "Field goal %",
+      "n": 579,
+      "mae": 4.666,
+      "rmse": 6.99,
+      "r2": 0.288,
+      "baseline_mae": 5.791,
+      "lift_vs_baseline": 1.125
+    },
+    {
+      "target": "3P%_NBA",
+      "label": "Three-point %",
+      "n": 579,
+      "mae": 7.274,
+      "rmse": 11.453,
+      "r2": 0.096,
+      "baseline_mae": 7.311,
+      "lift_vs_baseline": 0.037
+    },
+    {
+      "target": "FT%_NBA",
+      "label": "Free throw %",
+      "n": 579,
+      "mae": 7.314,
+      "rmse": 10.507,
+      "r2": 0.237,
+      "baseline_mae": 7.654,
+      "lift_vs_baseline": 0.34
+    },
+    {
+      "target": "GP_NBA",
+      "label": "Games played",
+      "n": 579,
+      "mae": 15.68,
+      "rmse": 22.839,
+      "r2": -0.063,
+      "baseline_mae": 16.277,
+      "lift_vs_baseline": 0.597
+    }
+  ]
+}

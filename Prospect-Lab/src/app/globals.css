@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #0b1220;
+    --foreground: #f4efe6;
+    --card: #121a2b;
+    --card-foreground: #f4efe6;
+    --popover: #121a2b;
+    --popover-foreground: #f4efe6;
+    --primary: #f0a202;
+    --primary-foreground: #1a1205;
+    --secondary: #1a2740;
+    --secondary-foreground: #e8eef8;
+    --muted: #182338;
+    --muted-foreground: #9aa8bd;
+    --accent: #1f6f5b;
+    --accent-foreground: #e7fff6;
+    --destructive: #e4572e;
+    --border: rgb(255 255 255 / 12%);
+    --input: rgb(255 255 255 / 14%);
+    --ring: #f0a202;
+    --radius: 0.75rem;
+    --court: #f0a202;
+    --pine: #1f6f5b;
+    --ink: #071018;
+    --panel: #101827;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 55% at 12% -10%, rgb(240 162 2 / 18%), transparent 55%),
+      radial-gradient(ellipse 60% 45% at 95% 5%, rgb(31 111 91 / 28%), transparent 50%),
+      radial-gradient(ellipse 50% 40% at 70% 100%, rgb(76 201 240 / 8%), transparent 55%),
+      linear-gradient(180deg, #0b1220 0%, #0a101b 45%, #080e18 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .court-grid {
+    background-image:
+      linear-gradient(rgb(240 162 2 / 7%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(240 162 2 / 7%) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .glass-panel {
+    @apply border border-white/10 backdrop-blur-md;
+    background-color: rgb(16 24 39 / 0.72);
+  }
+  .stat-glow {
+    box-shadow: 0 0 0 1px rgb(240 162 2 / 18%), 0 18px 40px rgb(0 0 0 / 35%);
+  }
+  .fade-up {
+    animation: fadeUp 0.7s ease-out both;
+  }
+  .fade-up-delay-1 {
+    animation: fadeUp 0.7s ease-out 0.12s both;
+  }
+  .fade-up-delay-2 {
+    animation: fadeUp 0.7s ease-out 0.24s both;
+  }
+  .pulse-ring {
+    animation: pulseRing 2.4s ease-out infinite;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}

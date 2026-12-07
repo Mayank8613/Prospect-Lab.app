@@ -1,0 +1,488 @@
+{
+  "source": "https://www.espn.com/nba/story/_/id/50596923/2027-nba-mock-draft-60-picks",
+  "author": "Jeremy Woo",
+  "asOf": "2026-12-03",
+  "title": "2027 NBA mock draft",
+  "picks": [
+    {
+      "pick": 1,
+      "player": "Tyran Stokes",
+      "position": "SF/PG",
+      "school": "Kansas",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 2,
+      "player": "Quentin Coleman",
+      "position": "SG/PG",
+      "school": "Illinois",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 3,
+      "player": "Caleb Holt",
+      "position": "SG/PG",
+      "school": "Arizona",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 4,
+      "player": "Stefan Joksimovic",
+      "position": "PG",
+      "school": "Baskonia (Spain)",
+      "classYear": "",
+      "round": 1
+    },
+    {
+      "pick": 5,
+      "player": "Motiejus Krivas",
+      "position": "C",
+      "school": "Arizona",
+      "classYear": "Senior",
+      "round": 1
+    },
+    {
+      "pick": 6,
+      "player": "Bruce Branch III",
+      "position": "SG/SF",
+      "school": "BYU",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 7,
+      "player": "Jordan Smith Jr.",
+      "position": "SG/PG",
+      "school": "Arkansas",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 8,
+      "player": "Ivan Kharchenkov",
+      "position": "SF",
+      "school": "Arizona",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 9,
+      "player": "Colben Landrew",
+      "position": "SG/SF",
+      "school": "UConn",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 10,
+      "player": "Thomas Haugh",
+      "position": "SF/PF",
+      "school": "Florida",
+      "classYear": "Senior",
+      "round": 1
+    },
+    {
+      "pick": 11,
+      "player": "Braylon Mullins",
+      "position": "SG",
+      "school": "UConn",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 12,
+      "player": "Alijah Arenas",
+      "position": "SG",
+      "school": "USC",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 13,
+      "player": "Amari Allen",
+      "position": "SF",
+      "school": "Alabama",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 14,
+      "player": "Caleb Gaskins",
+      "position": "PF/SF",
+      "school": "Miami",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 15,
+      "player": "Patrick Ngongba II",
+      "position": "C",
+      "school": "Duke",
+      "classYear": "Junior",
+      "round": 1
+    },
+    {
+      "pick": 16,
+      "player": "Sayon Keita",
+      "position": "C",
+      "school": "North Carolina",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 17,
+      "player": "Brandon McCoy Jr.",
+      "position": "SG",
+      "school": "Michigan",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 18,
+      "player": "Obinna Ekezie Jr.",
+      "position": "C",
+      "school": "Louisville",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 19,
+      "player": "Jordan Scott",
+      "position": "SF",
+      "school": "Michigan State",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 20,
+      "player": "Malachi Moreno",
+      "position": "C",
+      "school": "Kentucky",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 21,
+      "player": "Adonis Ratliff",
+      "position": "PF",
+      "school": "USC",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 22,
+      "player": "Billy Richmond III",
+      "position": "SG/SF",
+      "school": "Arkansas",
+      "classYear": "Junior",
+      "round": 1
+    },
+    {
+      "pick": 23,
+      "player": "Alex Condon",
+      "position": "PF/C",
+      "school": "Florida",
+      "classYear": "Senior",
+      "round": 1
+    },
+    {
+      "pick": 24,
+      "player": "Luigi Suigo",
+      "position": "C",
+      "school": "Villanova",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 25,
+      "player": "Tounde Yessoufou",
+      "position": "SF",
+      "school": "St. John's",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 26,
+      "player": "Jason Crowe Jr.",
+      "position": "SG/PG",
+      "school": "Missouri",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 27,
+      "player": "Austin Goosby",
+      "position": "SG/PG",
+      "school": "Texas",
+      "classYear": "Freshman",
+      "round": 1
+    },
+    {
+      "pick": 28,
+      "player": "Dash Daniels",
+      "position": "PG/SG",
+      "school": "SE Melbourne (Australia)",
+      "classYear": "",
+      "round": 1
+    },
+    {
+      "pick": 29,
+      "player": "Shelton Henderson",
+      "position": "SG/SF",
+      "school": "Miami",
+      "classYear": "Sophomore",
+      "round": 1
+    },
+    {
+      "pick": 30,
+      "player": "Andrej Stojakovic",
+      "position": "SG/SF",
+      "school": "Illinois",
+      "classYear": "Senior",
+      "round": 1
+    },
+    {
+      "pick": 31,
+      "player": "Dame Sarr",
+      "position": "SG/SF",
+      "school": "Duke",
+      "classYear": "Sophomore",
+      "round": 2
+    },
+    {
+      "pick": 32,
+      "player": "Miles Sadler",
+      "position": "PG",
+      "school": "West Virginia",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 33,
+      "player": "Hugo Yimga-Moukouri",
+      "position": "SF",
+      "school": "Nanterre",
+      "classYear": "",
+      "round": 2
+    },
+    {
+      "pick": 34,
+      "player": "Brady Koehler",
+      "position": "PF",
+      "school": "Notre Dame",
+      "classYear": "Sophomore",
+      "round": 2
+    },
+    {
+      "pick": 35,
+      "player": "Joseph Tugler",
+      "position": "PF/C",
+      "school": "Houston",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 36,
+      "player": "Anthony Thompson",
+      "position": "SF/PF",
+      "school": "Ohio State",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 37,
+      "player": "Miikka Muurinen",
+      "position": "PF",
+      "school": "Arkansas",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 38,
+      "player": "Maximo Adams",
+      "position": "SF",
+      "school": "North Carolina",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 39,
+      "player": "Tyler Tanner",
+      "position": "PG",
+      "school": "Vanderbilt",
+      "classYear": "Junior",
+      "round": 2
+    },
+    {
+      "pick": 40,
+      "player": "David Mirkovic",
+      "position": "PF/SF",
+      "school": "Illinois",
+      "classYear": "Sophomore",
+      "round": 2
+    },
+    {
+      "pick": 41,
+      "player": "JJ Andrews",
+      "position": "SG/SF",
+      "school": "Arkansas",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 42,
+      "player": "Davis Fogle",
+      "position": "SG",
+      "school": "Gonzaga",
+      "classYear": "Sophomore",
+      "round": 2
+    },
+    {
+      "pick": 43,
+      "player": "Christian Collins",
+      "position": "SF",
+      "school": "USC",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 44,
+      "player": "Michael Ruzic",
+      "position": "PF/C",
+      "school": "LSU",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 45,
+      "player": "Matas Vokietaitis",
+      "position": "C",
+      "school": "Texas",
+      "classYear": "Junior",
+      "round": 2
+    },
+    {
+      "pick": 46,
+      "player": "Na'jai Hines",
+      "position": "C",
+      "school": "UConn",
+      "classYear": "Sophomore",
+      "round": 2
+    },
+    {
+      "pick": 47,
+      "player": "Toni Bryant",
+      "position": "PF",
+      "school": "Missouri",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 48,
+      "player": "Dylan Mingo",
+      "position": "PG",
+      "school": "Baylor",
+      "classYear": "Freshman",
+      "round": 2
+    },
+    {
+      "pick": 49,
+      "player": "Cheickh Niang",
+      "position": "SG",
+      "school": "Trento",
+      "classYear": "",
+      "round": 2
+    },
+    {
+      "pick": 50,
+      "player": "Pryce Sandfort",
+      "position": "SG/SF",
+      "school": "Nebraska",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 51,
+      "player": "Amare Bynum",
+      "position": "PF",
+      "school": "Ohio State",
+      "classYear": "Sophomore",
+      "round": 2
+    },
+    {
+      "pick": 52,
+      "player": "Jeremy Fears Jr.",
+      "position": "PG",
+      "school": "Michigan State",
+      "classYear": "Junior",
+      "round": 2
+    },
+    {
+      "pick": 53,
+      "player": "Milan Momcilovic",
+      "position": "PF",
+      "school": "Kentucky",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 54,
+      "player": "Miles Byrd",
+      "position": "SG/SF",
+      "school": "Providence",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 55,
+      "player": "Baye Ndongo",
+      "position": "PF",
+      "school": "Pittsburgh",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 56,
+      "player": "Tomislav Ivisic",
+      "position": "C",
+      "school": "Illinois",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 57,
+      "player": "Mason Falslev",
+      "position": "SG",
+      "school": "Utah State",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 58,
+      "player": "Zvonimir Ivisic",
+      "position": "C",
+      "school": "Illinois",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 59,
+      "player": "Braden Huff",
+      "position": "PF/C",
+      "school": "Gonzaga",
+      "classYear": "Senior",
+      "round": 2
+    },
+    {
+      "pick": 60,
+      "player": "PJ Haggerty",
+      "position": "SG",
+      "school": "Texas A&M",
+      "classYear": "Senior",
+      "round": 2
+    }
+  ]
+}
