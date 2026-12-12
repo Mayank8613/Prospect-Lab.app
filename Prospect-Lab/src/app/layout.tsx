@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Manrope, Oswald, JetBrains_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { SiteHeader } from "@/components/site-header";
 import "./globals.css";
 
@@ -36,6 +37,7 @@ export default function RootLayout({
       >
         <SiteHeader />
         <main>{children}</main>
+        <Analytics />
       </body>
     </html>
   );
